@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Felix Gong (Jiaming Gong) — AI R&amp;D leader working on multi-agent systems, LLM worker routing, and cost-aware AI engineering.">
+  <meta name="author" content="Felix Gong">
+  <title>Felix Gong — Jiaming Gong</title>
+  <link rel="canonical" href="https://gongjiaming.github.io/">
+  <link rel="me" href="https://github.com/gongjiaming">
+  <link rel="me" href="https://x.com/jmgong871">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <p class="mark" aria-hidden="true">FG</p>
+  </header>
+  <main id="main">
+    <p class="eyebrow">Personal site</p>
+    <h1>Felix Gong</h1>
+    <p class="aka">Jiaming Gong</p>
+    <p class="lead">
+      AI R&amp;D leader focused on <strong>multi-agent systems</strong>,
+      <strong>LLM worker routing</strong>, and
+      <strong>cost-aware AI engineering</strong>.
+    </p>
+    <p class="body">
+      I design setups where a coordinator model plans, uses tools, and accepts
+      the result, while cheaper, more deterministic workers do the bulk of the
+      execution. The aim is practical: spend expensive turns on judgment, not
+      on work a script or a smaller model can finish.
+    </p>
+
+    <section aria-labelledby="work-title">
+      <h2 id="work-title">Featured work</h2>
+      <article class="card">
+        <p class="card-kicker">Open source pattern</p>
+        <h3>
+          <a href="https://github.com/gongjiaming/grok-bot-worker-routing">grok-bot-worker-routing</a>
+        </h3>
+        <p>
+          A four-layer worker routing pattern for
+          <a href="https://grok.com">Grok Bot</a>: L0 local scripts, L1
+          low-cost OpenAI-compatible APIs, L2 Codex CLI, and L3 Grok Bot for
+          planning, connectors, and acceptance. The repository ships reusable
+          wrappers, a routing skill, and secret-free JSONL traces. It is a
+          personal pattern, not a hosted product, and it does not claim
+          benchmarked savings.
+        </p>
+      </article>
+    </section>
+
+    <section aria-labelledby="links-title">
+      <h2 id="links-title">Elsewhere</h2>
+      <ul class="links">
+        <li><a href="https://github.com/gongjiaming">GitHub</a></li>
+        <li><a href="https://x.com/jmgong871">X @jmgong871</a></li>
+        <li><a href="https://github.com/gongjiaming/grok-bot-worker-routing">Routing repository</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Felix Gong. No analytics or third-party scripts on this page.</p>
+  </footer>
+</body>
+</html>
