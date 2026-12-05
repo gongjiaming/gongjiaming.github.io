@@ -6,4 +6,3 @@ Live at [https://gongjiaming.github.io](https://gongjiaming.github.io).
 
 The featured project is [grok-bot-worker-routing](https://github.com/gongjiaming/grok-bot-worker-routing).
 
-The repository retains its existing custom domain CNAME (`elfsmart.me`).
